@@ -8,6 +8,10 @@ The project focuses on tracking key workforce metrics, including overall headcou
 
 An interactive Excel dashboard was designed to provide a consolidated view of workforce performance and support data-driven HR decision-making.
 
+## 📊 Dashboard Preview
+
+![HR Analytics Dashboard](Image.png)
+
 ## Business Objectives
 
 - Monitor overall and active employee headcount.
